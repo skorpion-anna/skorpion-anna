@@ -1,16 +1,25 @@
-## Hi there 👋
+## Hi, I am Anna 👋
 
-<!--
-**skorpion-anna/skorpion-anna** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Systems / Business Analyst
 
-Here are some ideas to get you started:
+## Professional Profile
+A systems analyst with a strong background in legal practice. I bring unique value to organizations where **precision, risk management, and a deep understanding of end-to-end business processes** are critical. My expertise enables me to not only gather requirements but also to immediately contextualize them within:
+*   **Operational Activities**
+*   **Legal & Regulatory Constraints**
+*   **Automation Opportunities**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Core Motivation
+To design and implement IT solutions that **solve real business problems, increase operational efficiency, and mitigate risk.**
+
+## Target Position
+**Full-time Systems / Business Analyst** role in sectors where regulatory understanding and process excellence are paramount:
+
+*   🏭 Manufacturing
+*   💰 FinTech / Financial Services
+*   📦 Logistics & Supply Chain
+*   🤝 B2B Services
+*   📡 Telecom
+
+## Work Format & Openness
+*   **Preferred Format:** Remote or Hybrid.
+*   **Open to:** Both permanent positions and **structured internships with a clear path to permanent transition** for compelling opportunities.
